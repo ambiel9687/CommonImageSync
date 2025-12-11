@@ -1,5 +1,5 @@
 # https://github.com/jasonwong1991/easy_proxies
-name: Sync Image To GHCR
+name: Sync jasonwong1991/easy_proxies Image To GHCR
 
 on:
   workflow_dispatch:
